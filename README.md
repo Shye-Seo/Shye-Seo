@@ -11,18 +11,18 @@
 
   <p>
     <img alt="Projects" src="https://img.shields.io/badge/flagship_projects-3-0F2A3D?style=flat-square" />
-    <img alt="Tests" src="https://img.shields.io/badge/tests_(3_repos)-1%2C771-2E7D32?style=flat-square" />
-    <img alt="Vitest" src="https://img.shields.io/badge/unit_·_Vitest-1%2C141-4C9A2A?style=flat-square&logo=vitest&logoColor=white" />
-    <img alt="PHPUnit" src="https://img.shields.io/badge/PHPUnit-260-777BB4?style=flat-square&logo=php&logoColor=white" />
-    <img alt="Playwright" src="https://img.shields.io/badge/E2E-28_passed-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+    <img alt="Tests" src="https://img.shields.io/badge/tests_4_repos-2%2C070-2E7D32?style=flat-square" />
+    <img alt="Vitest" src="https://img.shields.io/badge/unit_·_Vitest-1%2C651-4C9A2A?style=flat-square&logo=vitest&logoColor=white" />
+    <img alt="PHPUnit" src="https://img.shields.io/badge/PHPUnit-320-777BB4?style=flat-square&logo=php&logoColor=white" />
+    <img alt="E2E and XCTest" src="https://img.shields.io/badge/E2E-43_·_XCTest_56-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
   </p>
 
   <p>
     <a href="#-flagship-projects">Flagship Projects</a> ·
     <a href="#-full-cycle--한-사람이-끝까지">Full-Cycle</a> ·
+    <a href="#-검증-재현">검증</a> ·
     <a href="#-그-외-저장소">Other Repos</a> ·
     <a href="#-tech-stack">Tech Stack</a> ·
-    <a href="#-github-stats">GitHub Stats</a> ·
     <a href="#-contact">Contact</a>
   </p>
 </div>
@@ -96,7 +96,7 @@
 • <b>훅 패턴 성과 시뮬레이터</b> — 같은 주제의 4가지 훅 유형을 카테고리 기준선·길이 감점으로 비교하고, 시뮬레이션 값에는 <code>실측 아님</code>을 표기<br />
 • 오디오 더킹 · 단어별 키네틱 자막 · 9:16 안전영역 · FFmpeg 6.0 실렌더 검증<br />
 • <b>쿼터 인지 발행 계획</b> — 예산이 없으면 실패가 아니라 다음 창으로 미루고, 슬롯·최소 간격·우선순위를 함께 지킴<br />
-• <b>테스트 796</b> — Vitest 611 · PHPUnit 185, 커버리지 89.7%
+• <b>테스트 997</b> — Vitest 812(커버리지 86.2%) · PHPUnit 185
 </p>
 
 <p>
@@ -118,16 +118,16 @@
 <p>국토교통부 아파트 매매·전월세 실거래가와 한국은행 ECOS 지표를 수집·정규화해 PostgreSQL에 적재하고, 같은 저장소의 REST API와 React 대시보드가 그 값을 지표로 보여 줍니다. 부산 16개 구·군에서는 <b>350세대 이상 단지만 골라 매매 급매를 모으는 레이더</b>로 동작하고, 사용자 행동 이벤트도 같은 스키마로 수집해 퍼널까지 계산합니다.</p>
 
 <p>
-• <b>350세대+ 매매 급매 레이더</b> — 부산 16개 구·군, 최근 중위가 대비 <b>-8% 이하</b>만 수집. 점수는 할인율 45 · 전세가율 20 · 거래량 15 · 단지 규모 20, 표본이 부족한 중위가는 근거와 함께 걸러냄<br />
+• <b>350세대+ 매매 급매 레이더</b> — 부산 16개 구·군, 최근 중위가 대비 <b>-8% 이하</b>만 수집. 점수는 할인율 45 · 전세가율 20 · 거래량 15 · 단지 규모 20, 표본 3건 미만 단지·면적은 제외<br />
 • <b>맞춤 알림 규칙 빌더</b> — 구·세대수·평형·할인율·점수 조건을 저장하면(<code>alert_rules</code>) 매칭 건수와 카카오 알림톡·웹훅 payload를 미리보기로 확인<br />
 • <b>전세가율·이상치 리스크</b> — 전월세 커넥터 + 월별 전세가율 뷰(<code>v_jeonse_ratio_monthly</code>), 수정 z-score·급락 스코어링<br />
-• <b>이벤트 정의를 한 곳에</b> — 17종 이벤트 · 5단계 퍼널을 <code>packages/shared</code>에 정의해 프론트 트래커·API·DB 집계가 같은 zod 스키마를 사용하고, 데모 하단 인스펙터에서 화면 조작마다 수집 → 스키마 검증 → 배치 버퍼 → 적재 → 퍼널 집계 5단계와 payload를 그대로 노출<br />
+• <b>이벤트 정의를 한 곳에</b> — <b>19종 이벤트 · 5단계 퍼널</b>을 <code>packages/shared</code>에 정의해 프론트 트래커·API·DB 집계가 같은 zod 스키마를 사용하고, 데모 하단 인스펙터에서 화면 조작마다 수집 → 스키마 검증 → 배치 버퍼 → 적재 → 퍼널 집계 5단계와 payload를 그대로 노출<br />
 • <b>해시 기반 멱등 업서트</b> — 정규화 후 <code>sha256</code> 거래 해시 + <code>ON CONFLICT DO UPDATE</code>, <code>RETURNING (xmax = 0)</code>으로 신규/갱신 분리<br />
 • <b>부분 실패를 숨기지 않는 실행 이력</b> — 실행/배치 2계층, <code>succeeded · partial · failed</code>, DLQ 재처리, 기준일(<code>as_of_date</code>)과 수집 시각 분리<br />
-• <b>PostgreSQL 16</b> — 12테이블 · BRIN/BTREE/GIN 인덱스 · 월 파티션 · 중위가 머티리얼라이즈드 뷰 · 순서 보정 퍼널 함수<br />
+• <b>PostgreSQL 16</b> — 14테이블 · BRIN/BTREE/GIN 인덱스 · 월 파티션 · 중위가 머티리얼라이즈드 뷰 2종 · 순서 보정 퍼널 함수<br />
 • <b>실시간 호가 레이더·인기 판정·5대 타겟 추천</b> — 네이버·당근 호가를 관측해 시세 대비 할인·직전 인하를 계산하고, 입지·거래량·가격 흐름 3축으로 급매를 걸러 반려견·아이·혼자·신혼·장기 관점별 순위를 냄<br />
 • <b>REST API + OpenAPI 3.0</b> — 데모에서 오퍼레이션별 Mock 실행과 스키마·관계 요약까지 확인, 인메모리/PostgreSQL 스토어를 같은 인터페이스로<br />
-• <b>테스트 317 + E2E 18</b> — shared 175 · api 43 · collector 55 · web 44, DDL과 업서트는 PostgreSQL 16 호환 엔진(PGlite)에서 실제 실행
+• <b>테스트 377</b> — 단위·통합 358 (shared 204 · api 49 · collector 55 · web 50) · Playwright E2E 19, DDL과 업서트는 PostgreSQL 16 호환 엔진(PGlite)에서 실제 실행
 </p>
 
 <p>
@@ -150,12 +150,40 @@
 | 계층 | 무엇을 했나 | 어디서 확인하나 |
 | --- | --- | --- |
 | **기획 · 요구 정의** | 정산 계약 규격, 이상 징후 판정표, 청구 가능/불가 분리 정책, 숏폼 5초 예산 설계, 급매 레이더 점수 배점과 표본 하한 | [대사 명세](https://github.com/Shye-Seo/commerce-seller-analytics/blob/main/docs/settlement-reconciliation-spec.md) · [파이프라인 명세](https://github.com/Shye-Seo/sns-shortform-automation/blob/main/docs/distributed-video-pipeline-spec.md) · [레이더·타겟 추천](https://github.com/Shye-Seo/prop-data-hub#주요-기능) |
-| **DB 설계** | MySQL 8.0 **12테이블**, ERD, 복합 인덱스 선택 근거, 실행 계획 측정, 멱등 유니크 키 · PostgreSQL 16 **12테이블**, BRIN/GIN, 월 파티션, 집계 뷰·퍼널 함수 | [ERD_SPEC.md](https://github.com/Shye-Seo/commerce-seller-analytics/blob/main/database/ERD_SPEC.md) · [init.sql](https://github.com/Shye-Seo/prop-data-hub/blob/main/infra/postgres/init.sql) |
+| **DB 설계** | MySQL 8.0 **12테이블**, ERD, 복합 인덱스 선택 근거, 실행 계획 측정, 멱등 유니크 키 · PostgreSQL 16 **14테이블**, BRIN/GIN, 월 파티션, 머티리얼라이즈드 뷰 2종·퍼널 함수 | [ERD_SPEC.md](https://github.com/Shye-Seo/commerce-seller-analytics/blob/main/database/ERD_SPEC.md) · [init.sql](https://github.com/Shye-Seo/prop-data-hub/blob/main/infra/postgres/init.sql) |
 | **백엔드** | PHP 8.2 OOP 도메인 · PDO 리포지토리, `SELECT … FOR UPDATE` + 낙관적 락, 해시체인 감사 로그, SENS 알림톡(HMAC 서명), Meta 웹훅 HMAC 검증 · Fastify + zod 수집 API, 급매 레이더·알림 규칙 API, 재시도·백오프·DLQ | [backend/](https://github.com/Shye-Seo/commerce-seller-analytics/tree/main/backend) · [apps/api](https://github.com/Shye-Seo/prop-data-hub/tree/main/apps/api) |
 | **프론트엔드** | Next.js 14 App Router · TypeScript strict · Tailwind, Web Worker 파싱, rAF 스로틀 가상화, 실시간 콘솔 · 급매 레이더 조건 패널과 이벤트 인스펙터 | [src/](https://github.com/Shye-Seo/commerce-seller-analytics/tree/main/src) · [apps/web](https://github.com/Shye-Seo/prop-data-hub/tree/main/apps/web) |
 | **운영 · 관측** | 해시체인 감사 로그 무결성 검증, Prometheus 메트릭, 스튜디오 콘솔, DLQ 재시도, 레이트리밋, 파이프라인 품질 뷰(보정·해제·기준일 불일치) | [shortform-engine src/](https://github.com/Shye-Seo/sns-shortform-automation/tree/main/src) · [pipeline 화면](https://github.com/Shye-Seo/prop-data-hub/blob/main/apps/web/src/pages/Pipeline.tsx) |
 
-> **정직하게 남긴 경계** — Meta DM · SENS 실제 발송, 마켓 Open API 실호출, Redis 실서버, 공공데이터포털·ECOS 라이브 호출은 자격 증명이 없어 **어댑터 · 서명 벡터 · 응답 픽스처 · 실패 분류까지**를 검증 범위로 두고 README에 명시했습니다. AWS 배포와 Docker 이미지 빌드도 하지 않았고(템플릿·구성만 작성), 그 사실을 문서에 적었습니다. 검증한 것과 못 한 것을 구분해 적는 것이 이 포트폴리오의 규칙입니다.
+> **정직하게 남긴 경계** — Meta DM · SENS 실제 발송, 마켓 Open API 실호출, Redis 실서버, 공공데이터포털·ECOS 라이브 호출은 자격 증명이 없어 **어댑터 · 서명 벡터 · 응답 픽스처 · 실패 분류까지**를 검증 범위로 두고 README에 명시했습니다. AWS 배포와 Docker 이미지 빌드도 하지 않았고(템플릿·구성만 작성), 그 사실을 문서에 적었습니다. MySQL이 필요한 PHPUnit 25건은 DB가 없으면 건너뛰고, 그 사실도 숨기지 않습니다. 검증한 것과 못 한 것을 구분해 적는 것이 이 포트폴리오의 규칙입니다.
+
+---
+
+## 🧪 검증 재현
+
+숫자는 README에 적힌 그대로 다시 나옵니다. Node 20 · PHP 8.2 기준입니다.
+
+```bash
+# 1호: 정산 대사 · 선착순 쿠폰 원장 · 가격 탄력성 · 경보 룰
+git clone https://github.com/Shye-Seo/commerce-seller-analytics && cd commerce-seller-analytics
+npm ci && npm test                                   # Vitest 481
+npx playwright install && npm run test:e2e           # Playwright E2E 24
+cd backend && composer install && vendor/bin/phpunit # PHPUnit 135
+php bin/flash-drop-simulate.php --stock=1000 --workers=16 --per-worker=120   # 오버이슈 검증 (로컬 MySQL 8.0 필요)
+
+# 2호: 숏폼 자동화 파이프라인 · OSMU · 훅 패턴
+git clone https://github.com/Shye-Seo/sns-shortform-automation && cd sns-shortform-automation
+npm ci && npm run verify                             # typecheck + lint + Vitest 812
+cd backend && composer install && vendor/bin/phpunit # PHPUnit 185 (MySQL 없으면 25건 스킵)
+
+# 3호: 공공데이터 수집 · 급매 레이더 · 행동 이벤트 모노레포
+git clone https://github.com/Shye-Seo/prop-data-hub && cd prop-data-hub
+pnpm install && pnpm -r test                         # Vitest 358 (shared 204 · api 49 · collector 55 · web 50)
+pnpm test:e2e                                        # Playwright 19 (프로덕션 빌드)
+pnpm --filter @prop/collector once                   # 수집 → 정규화 → 적재 1회 실행(샘플 응답)
+```
+
+마지막 확인: 2026-12-09 (1호 Vitest 481 · PHPUnit 135 / 2호 Vitest 812 · PHPUnit 185 / 3호 Vitest 358). E2E와 iOS 테스트는 각 저장소의 마지막 기록을 따릅니다.
 
 ---
 
@@ -163,8 +191,9 @@
 
 | 저장소 | 내용 |
 | --- | --- |
-| [voice-guard-ios](https://github.com/Shye-Seo/voice-guard-ios) | 주변 대화의 감정 격양(성량 급등 · 피치 상승 · 에너지 급변)을 온디바이스로 감지해 프리롤부터 자동 녹음하는 iOS 앱. SwiftUI · 2-Stage VAD · 앱 잠금/파일 암호화 · 코어 17 XCTest |
+| [voice-guard-ios](https://github.com/Shye-Seo/voice-guard-ios) | 주변 대화의 감정 격양(성량 급등 · 피치 상승 · 에너지 급변)을 온디바이스로 감지해 프리롤부터 자동 녹음하는 iOS 앱. SwiftUI · 2-Stage VAD · 앱 잠금/파일 암호화 · 코어 XCTest 45 + DSP 시나리오 11 |
 | [quoguri-blog](https://github.com/Shye-Seo/quoguri-blog) | Astro 7 정적 블로그 — 애드센스·쿠팡 파트너스 카드, SEO·RSS·사이트맵, GitHub Actions → GitHub Pages 배포 |
+| [paws-cycle-diet](https://github.com/Shye-Seo/paws-cycle-diet) | 50종 도트펫과 함께 쓰는 생리주기·다이어트 웹앱. 빌드 도구 없는 바닐라 JS, 모바일 세이프 에어리어 대응, 홈 화면에 추가(PWA) |
 | [Python_game31](https://github.com/Shye-Seo/Python_game31) | 웹에서 바로 실행되는 미니게임 4종 — 배스킨라빈스31 필승 AI · 숫자야구 · 반응속도 · 짝맞추기 |
 
 ---
@@ -196,6 +225,7 @@
 <img alt="Vitest" src="https://img.shields.io/badge/Vitest-4C9A2A?style=flat-square&logo=vitest&logoColor=white" />
 <img alt="PHPUnit" src="https://img.shields.io/badge/PHPUnit-777BB4?style=flat-square&logo=php&logoColor=white" />
 <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+<img alt="XCTest" src="https://img.shields.io/badge/XCTest-F05138?style=flat-square&logo=swift&logoColor=white" />
 <img alt="ESLint" src="https://img.shields.io/badge/ESLint_·_tsc_strict-4B32C3?style=flat-square&logo=eslint&logoColor=white" />
 
 **Ops · Observability**
@@ -209,7 +239,7 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img alt="Engineering footprint" src="assets/footprint-1771.svg" width="100%" />
+  <img alt="Engineering footprint" src="assets/footprint-2070.svg" width="100%" />
 <br /><br />
   <img alt="GitHub contributions" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shye-Seo&amp;theme=github_dark" width="100%" />
 <br />
@@ -217,27 +247,7 @@
   <img height="180" alt="Repos per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Shye-Seo&amp;theme=github_dark" />
 </div>
 
-위 왼쪽 카드는 이 저장소에 커밋된 정적 SVG이고, 아래 세 카드는 GitHub 활동 그래프입니다. 세 프로젝트의 실력 증거는 아래 **재현 명령**으로 직접 확인하실 수 있습니다.
-
-```bash
-# 1호: 정산 대사 · 선착순 쿠폰 원장 · 가격 탄력성 · 경보 룰
-git clone https://github.com/Shye-Seo/commerce-seller-analytics && cd commerce-seller-analytics
-npm ci && npm test                                   # Vitest 431
-npx playwright install && npm run test:e2e           # Playwright E2E 15
-cd backend && composer install && vendor/bin/phpunit # PHPUnit 135
-php bin/flash-drop-simulate.php --stock=1000 --workers=16 --per-worker=120   # 다중 프로세스 오버이슈 검증
-
-# 2호: 숏폼 자동화 파이프라인 · OSMU · 훅 패턴
-git clone https://github.com/Shye-Seo/sns-shortform-automation && cd sns-shortform-automation
-npm ci && npm run verify                             # typecheck + lint + Vitest 508
-cd backend && composer install && vendor/bin/phpunit # PHPUnit 125
-
-# 3호: 공공데이터 수집 · 급매 레이더 · 행동 이벤트 모노레포
-git clone https://github.com/Shye-Seo/prop-data-hub && cd prop-data-hub
-pnpm install && pnpm -r test                         # Vitest 202 (shared · api · collector · web)
-pnpm test:e2e                                        # Playwright 13 (프로덕션 빌드)
-pnpm --filter @prop/collector once                   # 수집 → 정규화 → 적재 1회 실행(샘플 응답)
-```
+위 왼쪽 카드는 이 저장소에 커밋된 정적 SVG이고, 아래 세 카드는 GitHub 활동 그래프입니다. 세 프로젝트의 실력 증거는 위 **검증 재현** 명령으로 직접 확인하실 수 있습니다.
 
 ---
 
@@ -245,10 +255,12 @@ pnpm --filter @prop/collector once                   # 수집 → 정규화 → 
 
 <div align="center">
 
-<a href="mailto:tjtmdgp95@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-tjtmdgp95@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+<a href="mailto:seounghye95@naver.com"><img alt="Email" src="https://img.shields.io/badge/Email-seounghye95@naver.com-03C75A?style=flat-square&logo=naver&logoColor=white" /></a>
 <a href="https://github.com/Shye-Seo"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Shye--Seo-181717?style=flat-square&logo=github&logoColor=white" /></a>
 <a href="https://blog.naver.com/shye_s"><img alt="Blog" src="https://img.shields.io/badge/Blog-blog.naver.com%2Fshye__s-03C75A?style=flat-square&logo=naver&logoColor=white" /></a>
 
 <sub>커머스 SaaS 4년 · 정보처리기사 · 부산</sub>
+
+<sub>© 2026 서승혜. All rights reserved. 저장소의 코드·문서·화면 구성의 무단 복제·배포·상업적 이용을 허용하지 않습니다.</sub>
 
 </div>
