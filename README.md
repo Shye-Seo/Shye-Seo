@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Seunghye Seo — 4-Year Full-Cycle Software Engineer" width="100%" />
+  <img src="assets/banner.svg" alt="Seunghye Seo — 4th-Year Full-Cycle Software Engineer" width="100%" />
 
   <h1>Hi there, I'm Seunghye Seo 👋</h1>
-  <h3>4-Year Full-Cycle Software Engineer</h3>
+  <h3>4th-Year Full-Cycle Software Engineer</h3>
 
   <p>
     <b>커머스 SaaS, 고동시성 선착순 원장, 숏폼 발행 파이프라인, 공공데이터 수집·지표 파이프라인을 만드는 1인 풀사이클 개발자</b><br />
@@ -259,7 +259,7 @@ pnpm --filter @prop/collector once                   # 수집 → 정규화 → 
 <a href="https://github.com/Shye-Seo"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Shye--Seo-181717?style=flat-square&logo=github&logoColor=white" /></a>
 <a href="https://blog.naver.com/shye_s"><img alt="Blog" src="https://img.shields.io/badge/Blog-blog.naver.com%2Fshye__s-03C75A?style=flat-square&logo=naver&logoColor=white" /></a>
 
-<sub>커머스 SaaS 4년 · 정보처리기사 · 부산</sub>
+<sub>커머스 SaaS·프로덕트 개발 4년 차 · 정보처리기사 · 부산</sub>
 
 <sub>© 2026 서승혜. All rights reserved. 저장소의 코드·문서·화면 구성의 무단 복제·배포·상업적 이용을 허용하지 않습니다.</sub>
 
