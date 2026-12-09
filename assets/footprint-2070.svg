@@ -19,28 +19,30 @@
 
   <g stroke="#1E3A5F" stroke-width="1" stroke-opacity="0.7">
     <line x1="30" y1="84" x2="850" y2="84"/>
-    <line x1="30" y1="166" x2="850" y2="166"/>
-    <line x1="303" y1="96" x2="303" y2="238"/>
-    <line x1="577" y1="96" x2="577" y2="238"/>
+    <line x1="30" y1="172" x2="850" y2="172"/>
+    <line x1="302" y1="96" x2="302" y2="238"/>
+    <line x1="582" y1="96" x2="582" y2="238"/>
   </g>
 
   <g font-family="ui-monospace, Menlo, Consolas, monospace">
     <text x="30" y="126" font-size="30" font-weight="700" fill="#F8FAFC">2,070</text>
-    <text x="30" y="148" font-size="12" fill="#94A3B8">1,651 Vitest · 320 PHPUnit · 43 E2E · 56 XCTest</text>
+    <text x="30" y="147" font-size="12" fill="#94A3B8">1,651 Vitest · 320 PHPUnit</text>
+    <text x="30" y="162" font-size="12" fill="#94A3B8">43 E2E · 56 XCTest (iOS)</text>
 
-    <text x="323" y="126" font-size="30" font-weight="700" fill="#F8FAFC">612ms</text>
-    <text x="323" y="148" font-size="12" fill="#94A3B8">parse 100k-row settlement CSV (12.98MB)</text>
+    <text x="322" y="126" font-size="30" font-weight="700" fill="#F8FAFC">612ms</text>
+    <text x="322" y="147" font-size="12" fill="#94A3B8">100k-row CSV parse · 12.98MB</text>
 
-    <text x="597" y="126" font-size="30" font-weight="700" fill="#38BDF8">0</text>
-    <text x="597" y="148" font-size="12" fill="#94A3B8">oversell · 16 concurrent workers, stock 1,000</text>
+    <text x="602" y="126" font-size="30" font-weight="700" fill="#38BDF8">0</text>
+    <text x="602" y="147" font-size="12" fill="#94A3B8">oversell, stock 1,000</text>
+    <text x="602" y="162" font-size="12" fill="#94A3B8">16 concurrent workers</text>
 
     <text x="30" y="208" font-size="30" font-weight="700" fill="#F8FAFC">5s</text>
-    <text x="30" y="230" font-size="12" fill="#94A3B8">coupon dispatch SLA after a reel comment</text>
+    <text x="30" y="229" font-size="12" fill="#94A3B8">coupon dispatch after a reel comment</text>
 
-    <text x="323" y="208" font-size="30" font-weight="700" fill="#F8FAFC">41</text>
-    <text x="323" y="230" font-size="12" fill="#94A3B8">abuse blocked in a 1,000-comment burst</text>
+    <text x="322" y="208" font-size="30" font-weight="700" fill="#F8FAFC">41</text>
+    <text x="322" y="229" font-size="12" fill="#94A3B8">abuse blocked, 1,000-comment burst</text>
 
-    <text x="597" y="208" font-size="30" font-weight="700" fill="#F8FAFC">14</text>
-    <text x="597" y="230" font-size="12" fill="#94A3B8">PostgreSQL tables · 2 materialized views</text>
+    <text x="602" y="208" font-size="30" font-weight="700" fill="#F8FAFC">14</text>
+    <text x="602" y="229" font-size="12" fill="#94A3B8">PostgreSQL tables · 2 matviews</text>
   </g>
 </svg>
